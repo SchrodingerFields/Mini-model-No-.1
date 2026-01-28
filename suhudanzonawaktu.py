@@ -54,6 +54,7 @@ while True:
         print("1. konversi suhu")
         print("2. zona waktu")
         print("3. keluar")
+        print("terimakasih sudah mencoba!!")
         print("="*30)
         pilihan = input("silahkan pilih diantara opsi 1/2/3 yang ingin kamu pilih : ").lower()
         time.sleep(2)
